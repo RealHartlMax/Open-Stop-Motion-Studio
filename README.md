@@ -4,6 +4,8 @@
 **Platform:** Windows, macOS, Linux (.NET 10, Avalonia)  
 **Status:** Early MVP / früher MVP
 
+[![Listed on Remade](https://remade.wiki/badges/listed-on-remade.svg)](https://remade.wiki/projects/open-stop-motion-studio/)
+
 `CHANGELOG:` [CHANGELOG.md](CHANGELOG.md)  
 `Vendor SDK notes:` [SDKs/README.md](SDKs/README.md)
 `Update manifest:` [versions.json](versions.json)
